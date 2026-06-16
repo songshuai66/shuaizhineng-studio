@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>墅爱智装工作室 — 系统审计报告</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 1100px; margin: 0 auto; padding: 20px; background: #f8f9fa; }
+h1 { color: #1a1a2e; } h2 { color: #c62828; margin-top: 24px; }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 16px; }
+th { background: #1a1a2e; color: #fff; padding: 10px 12px; text-align: center; font-size: 13px; }
+td { padding: 8px 12px; text-align: center; border-bottom: 1px solid #eee; font-size: 12px; }
+.status-keep { color: #2e7d32; font-weight: 600; }
+.status-delete { color: #c62828; font-weight: 600; text-decoration: line-through; }
+</style>
+</head>
+<body>
+<h1>🗄️ 墅爱智装工作室版 — 系统审计报告</h1>
+<p>生成日期: 2026-06-16 | 版本: v1.0</p>
+
+<h2>✂️ 已删除表</h2>
+<table>
+<tr><th>表名</th><th>删除原因</th><th>状态</th></tr>
+<tr><td>feature_flags</td><td>无功能开关</td><td class="status-delete">已删除</td></tr>
+<tr><td>field_role_permissions</td><td>无字段权限</td><td class="status-delete">已删除</td></tr>
+<tr><td>permission_defs</td><td>无权限体系</td><td class="status-delete">已删除</td></tr>
+<tr><td>user_roles</td><td>无角色</td><td class="status-delete">已删除</td></tr>
+<tr><td>roles</td><td>无角色</td><td class="status-delete">已删除</td></tr>
+<tr><td>departments</td><td>无部门</td><td class="status-delete">已删除</td></tr>
+<tr><td>subscriptions</td><td>无订阅</td><td class="status-delete">已删除</td></tr>
+<tr><td>license_keys</td><td>无许可</td><td class="status-delete">已删除</td></tr>
+<tr><td>platforms</td><td>无平台</td><td class="status-delete">已删除</td></tr>
+<tr><td>tenant_ai_keys</td><td>单租户</td><td class="status-delete">已删除</td></tr>
+<tr><td>scrape_history</td><td>无爬虫</td><td class="status-delete">已删除</td></tr>
+<tr><td>schema_migrations</td><td>无版本迁移</td><td class="status-delete">已删除</td></tr>
+<tr><td>user_sessions</td><td>auth 自动重建</td><td class="status-delete">已删除</td></tr>
+<tr><td>design_operation_logs</td><td>设计师操作日志非必要</td><td class="status-delete">已删除</td></tr>
+</table>
+
+<h2>✅ 保留业务表（全部）</h2>
+<p style="color:#666;">customers, designs, design_*, renovation_*, projects, project_*, category_nodes, products, product_*, inventory, purchase_orders, suppliers, warehouses, stock_movements, contracts, contract_*, service_*, finance_*, dictionaries, users, quotes, ai_config, upload等所有业务表均保留。</p>
+
+<p><em>待 db-refactor skill 逐表审计后更新。</em></p>
+</body>
+</html>

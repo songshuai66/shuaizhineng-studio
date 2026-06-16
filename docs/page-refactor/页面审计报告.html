@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>墅爱智装工作室 — 页面审计报告</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 1200px; margin: 0 auto; padding: 20px; background: #f8f9fa; }
+h1 { color: #1a1a2e; } h2 { color: #2e7d32; margin-top: 24px; }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 16px; }
+th { background: #1a1a2e; color: #fff; padding: 10px 12px; text-align: center; font-size: 13px; }
+td { padding: 8px 12px; text-align: center; border-bottom: 1px solid #eee; font-size: 12px; }
+.status-ok { color: #2e7d32; font-weight: 600; }
+.status-pending { color: #f57f17; font-weight: 600; }
+.total-row { background: #f5f5f5; font-weight: 600; }
+</style>
+</head>
+<body>
+<h1>🏠 墅爱智装工作室版 — 页面审计报告</h1>
+<p>生成日期: 2026-06-16 | 版本: v1.0 初始版 | 基于母项目精简</p>
+
+<h2>📊 概览</h2>
+<table>
+<tr><th>指标</th><th>数值</th></tr>
+<tr><td>保留模块</td><td>11</td></tr>
+<tr><td>保留页面</td><td>~54</td></tr>
+<tr><td>已审计</td><td>0</td></tr>
+<tr><td>待审计</td><td>~54</td></tr>
+</table>
+
+<h2>📋 模块页面清单</h2>
+<table>
+<tr><th>#</th><th>模块</th><th>页面</th><th>审计状态</th><th>数据源(dbCol)</th><th>问题</th></tr>
+<tr><td>1</td><td>工作台</td><td>Dashboard</td><td class="status-pending">待审计</td><td>聚合查询</td><td>—</td></tr>
+<tr><td>2</td><td>客户管理</td><td>CustomerList (合并)</td><td class="status-pending">待审计</td><td>customers</td><td>—</td></tr>
+<tr><td>2</td><td>客户管理</td><td>CustomerSettings</td><td class="status-pending">待审计</td><td>customer_field_configs</td><td>—</td></tr>
+<tr><td>3</td><td>方案管理</td><td>MyPlans / AiQuote / CanvasDesign / DesignSettings / ExportPreview / ExportCanvas</td><td class="status-pending">待审计</td><td>designs</td><td>—</td></tr>
+<tr><td>4</td><td>装修管理</td><td>RenovationQuote / QuoteForm / TemplateList / PlanList / PlanDetail / PackageList / MaterialPrice / Settings</td><td class="status-pending">待审计</td><td>renovation_*</td><td>—</td></tr>
+<tr><td>5</td><td>项目管理</td><td>Dashboard / List(Hub) / Schedule / Expenses / Settings</td><td class="status-pending">待审计</td><td>projects</td><td>—</td></tr>
+<tr><td>6</td><td>产品管理</td><td>List / Form / Images / Settings</td><td class="status-pending">待审计</td><td>products</td><td>—</td></tr>
+<tr><td>7</td><td>供应链</td><td>MyStock / Movements / ProjectPurchasing / SupplierQuotes / PurchaseOrders / Settings</td><td class="status-pending">待审计</td><td>inventory, purchase_orders</td><td>—</td></tr>
+<tr><td>8</td><td>合同管理</td><td>List / Seals / Templates / Settings</td><td class="status-pending">待审计</td><td>contracts</td><td>—</td></tr>
+<tr><td>9</td><td>售后管理</td><td>Tickets / Items / Warranty / Flow / Settings</td><td class="status-pending">待审计</td><td>service_*</td><td>—</td></tr>
+<tr><td>10</td><td>财务管理</td><td>Project / Daily / Flow / Accounts / ArAp / Invoices / Reports</td><td class="status-pending">待审计</td><td>finance_*</td><td>—</td></tr>
+<tr><td>11</td><td>统一设置</td><td>Settings</td><td class="status-pending">待审计</td><td>dictionaries, users</td><td>—</td></tr>
+<tr class="total-row"><td colspan="3">合计</td><td>0 已审计 / 11 待审计</td><td colspan="2">—</td></tr>
+</table>
+
+<h2>🗑️ 已删除模块</h2>
+<table>
+<tr><th>模块</th><th>页面数</th><th>删除原因</th></tr>
+<tr><td>数据统计</td><td>5</td><td>简版统计嵌入工作台</td></tr>
+<tr><td>系统管理</td><td>1</td><td>合并到统一设置</td></tr>
+<tr><td>权限组件</td><td>4</td><td>无权限体系</td></tr>
+</table>
+
+<p><em>待 page-refactor skill 逐页审计后更新状态。</em></p>
+</body>
+</html>

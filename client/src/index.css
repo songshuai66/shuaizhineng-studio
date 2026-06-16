@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text',
+    'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #f5f5f7;
+  color: #1d1d1f;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+/* 隐藏排序上下箭头 */
+.ant-table-column-sorter {
+  display: none;
+}
+
+/* 表格表头和内容默认居中对齐（!important 覆盖 antd cssinjs） */
+.ant-table-thead > tr > th {
+  text-align: center !important;
+}
+.ant-table-tbody > tr > td {
+  text-align: center !important;
+}
+/* 覆盖居中对齐 */
+.ant-table-thead > tr > th.col-left {
+  text-align: left !important;
+}
+.ant-table-tbody > tr > td.col-left {
+  text-align: left !important;
+}
+.ant-table-thead > tr > th.col-right {
+  text-align: right !important;
+}
+.ant-table-tbody > tr > td.col-right {
+  text-align: right !important;
+}
+
+/* 跟进超时行红色背景 */
+.row-overdue {
+  background: #fff1f0 !important;
+}
+.row-overdue:hover {
+  background: #ffe7e5 !important;
+}
+.row-overdue td {
+  background: transparent !important;
+}

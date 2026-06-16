@@ -1,0 +1,29 @@
+/* ========== 调试标签系统（后期删除本文件即可移除） ========== */
+
+body.debug-on [data-dev] {
+  outline: 1px dashed rgba(0, 113, 227, 0.5);
+  outline-offset: 1px;
+}
+
+body.debug-on [data-dev]:hover {
+  outline: 2px dashed #0071e3;
+  outline-offset: 0;
+}
+
+body.debug-on th.ant-table-cell[data-dev] {
+  outline: 1px dashed rgba(0, 113, 227, 0.5);
+  outline-offset: -1px;
+}
+
+/* 右键菜单按钮悬停 */
+#__debug_copy_btn:hover {
+  background: #007AFF !important;
+}
+
+/* 用户管理 — 部门行背景区分 */
+.dept-row.ant-table-row {
+  background: #fafafa;
+}
+.dept-row.ant-table-row:hover > td {
+  background: #f0f0f0 !important;
+}
